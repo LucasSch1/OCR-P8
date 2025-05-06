@@ -3,8 +3,8 @@
 ## 📥 1. Cloner le projet
 Clonez le dépôt sur votre machine locale :
 ```bash
-git clone https://github.com/LucasSch1/P8.git
-cd P8
+git clone https://github.com/LucasSch1/OCR-P8.git
+cd OCR-P8
 ```
 ## ⚙️ 2. Installer les dépendances
 Exécutez la commande suivante pour installer les dépendances PHP :
